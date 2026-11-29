@@ -5,29 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>La Máquina de Caja — edición metalmecánica</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Baloo+2:wght@600;700;800&display=swap');
   :root {
-    --sky: #6ec8ff; --sky2: #a8e0ff; --horizon: #ffb04d; --sun: #ffd46a;
-    --grass: #4faf3a; --grass2: #2f8a2a; --wood: #7a4a24; --wood2: #4e2c0e;
-    --paper: #fff4d6; --card: #fff8e4; --panel: #fff4d6; --panel2: #ffe7a3; --track: #e9d7a3;
-    --ink: #1a2a12; --ink2: #5a4e2f; --line: #4e2c0e;
-    --coin: #ffcf3a; --fire: #ff6a1a; --heart: #ef3b4d; --leaf: #2f8a2a;
-    --steel: #2b6fd8; --copper: #d35200; --cash: #1f8b3a; --gold: #d9a500; --debt: #d9263a; --ok: #1f8b3a;
-    --vac: #6cc0ff; --agro: #83d26a;
+    --sky: #7ec8ef; --sky2: #bfe5f8;
+    --sand: #e8b96f; --sand2: #c48e3f; --earth: #8b5a2b; --earth2: #5a3a1a;
+    --panel: #fff8e1; --card: #ffffff; --panel2: #ffe8b0; --track: #e5c892;
+    --ink: #2a1a0a; --ink2: #6b4a2a; --line: #8b5a2b;
+    --dozer: #ffc72c; --dozer2: #e09a0b; --steelBody: #4b5563;
+    --coin: #ffcf3a; --coin2: #d9a500; --gem: #26c6da;
+    --steel: #4b5563; --copper: #c05020; --cash: #2e7d32; --gold: #d9a500; --debt: #d13525; --ok: #2e7d32;
+    --vac: #7ec8ef; --agro: #9ccc65;
     --realbg: #d6efd1; --realfg: #1f6b1f; --proybg: #ffe2b0; --proyfg: #9a5a0f;
-    --fontArcade: "Press Start 2P", "VT323", "Consolas", monospace;
-    --fontBody: "VT323", "Consolas", "Courier New", monospace;
-    --outline: -2px 0 0 #000, 2px 0 0 #000, 0 -2px 0 #000, 0 2px 0 #000, 2px 2px 0 #000;
+    --fontTitle: "Baloo 2", "Fredoka", "Trebuchet MS", sans-serif;
+    --fontBody: "Fredoka", "Baloo 2", "Trebuchet MS", sans-serif;
+    --outline: -1.5px 0 0 var(--ink), 1.5px 0 0 var(--ink), 0 -1.5px 0 var(--ink), 0 1.5px 0 var(--ink), 2px 2px 0 var(--ink);
   }
   * { box-sizing: border-box; }
-  html, body { margin: 0; color: var(--ink); font: 19px/1.35 var(--fontBody);
+  html, body { margin: 0; color: var(--ink); font: 15px/1.4 var(--fontBody), sans-serif;
     background:
-      radial-gradient(360px 180px at 84% 20%, rgba(255,212,106,.9), rgba(255,180,77,0) 70%),
-      radial-gradient(180px 90px at 18% 14%, rgba(255,255,255,.85), rgba(255,255,255,0) 70%),
-      radial-gradient(240px 110px at 46% 10%, rgba(255,255,255,.7), rgba(255,255,255,0) 70%),
-      linear-gradient(180deg, #6ec8ff 0%, #a8e0ff 42%, #ffd79a 70%, #ffb04d 85%, #4faf3a 92%, #2f8a2a 100%);
-    background-attachment: fixed; image-rendering: pixelated; }
-  body { font-size: 15px; font-family: "Trebuchet MS", "Verdana", sans-serif; }
+      radial-gradient(200px 100px at 82% 12%, rgba(255,255,255,.85), rgba(255,255,255,0) 70%),
+      radial-gradient(260px 120px at 22% 10%, rgba(255,255,255,.75), rgba(255,255,255,0) 70%),
+      radial-gradient(420px 220px at 50% 24%, rgba(255,230,160,.55), rgba(255,230,160,0) 72%),
+      linear-gradient(180deg, #7ec8ef 0%, #bfe5f8 35%, #ffe3a8 60%, #e8b96f 78%, #c48e3f 100%);
+    background-attachment: fixed; }
   button { font: inherit; }
   .num { font-variant-numeric: tabular-nums; }
   header { padding: 18px 24px 4px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
@@ -202,80 +202,136 @@
   @media (max-width: 420px) { .strip { grid-template-columns: repeat(2, 1fr); } .leyenda button { padding: 6px 7px; grid-template-columns: 22px 1fr; gap: 0 6px; } .leyenda .n { width: 22px; height: 22px; font-size: 11.5px; } .leyenda .nom { font-size: 12.5px; } .leyenda .val { font-size: 11.5px; } }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
-  /* ---------- Wonder Boy arcade ---------- */
-  .arc { font-family: var(--fontArcade); text-transform: uppercase; letter-spacing: .04em; }
-  header { padding-top: 22px; }
-  header h1 { font-family: var(--fontArcade); font-size: 22px; letter-spacing: .02em; color: #fff;
-    text-shadow: var(--outline), 4px 4px 0 var(--wood2); line-height: 1.1; }
-  header p { color: #0e2e0b; font-weight: 700; text-shadow: 0 1px 0 rgba(255,255,255,.55); font-size: 14px; }
-  .card { background: var(--card); border: 3px solid var(--wood2); border-radius: 10px;
-    box-shadow: 0 6px 0 var(--wood2), 0 10px 0 rgba(0,0,0,.18); padding: 12px; }
-  h2.t { font-family: var(--fontArcade); color: var(--wood2); font-size: 11px; letter-spacing: .08em; text-shadow: 1px 1px 0 var(--sun); }
-  .reloj .fecha { font-family: var(--fontArcade); font-size: 18px; color: #fff; text-shadow: var(--outline); line-height: 1.15; }
-  .chip { background: var(--panel2); color: var(--ink); border: 2px solid var(--wood2); border-radius: 6px; font-weight: 800; padding: 2px 8px; }
-  .chip.vac { background: var(--vac); color: #0a2a44; border-color: #16496b; }
-  .chip.agro { background: var(--agro); color: #0e2e0b; border-color: #2f6b22; }
-  .btn { font-family: var(--fontArcade); font-size: 12px; letter-spacing: .04em; color: #fff;
-    background: linear-gradient(180deg, #ef3b4d, #c0202f); border: 3px solid var(--wood2); border-radius: 8px;
-    padding: 10px 14px; box-shadow: 0 4px 0 var(--wood2); text-shadow: 1px 1px 0 rgba(0,0,0,.4); transform: translateY(0); transition: transform .06s ease, box-shadow .06s ease; }
-  .btn:hover:not(:disabled) { transform: translateY(-1px); }
-  .btn:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 2px 0 var(--wood2); }
-  .btn.sec { background: linear-gradient(180deg, #ffe37a, #ffcf3a); color: var(--wood2); }
-  .btn.play { background: linear-gradient(180deg, #5bd84b, #2f8a2a); }
-  .seg button { font-family: var(--fontArcade); font-size: 10px; letter-spacing: .04em; color: var(--wood2);
-    background: var(--panel2); border: 2px solid var(--wood2); border-radius: 6px; box-shadow: 0 2px 0 var(--wood2); }
-  .seg button[aria-pressed=true] { background: var(--heart); color: #fff; text-shadow: 1px 1px 0 rgba(0,0,0,.35); }
-  #patrimonioTxt { font-family: var(--fontArcade); font-size: 12px; padding: 2px 6px; border-radius: 4px; }
-  #patrimonioTxt.pos { color: #fff; background: var(--ok); text-shadow: 1px 1px 0 rgba(0,0,0,.4); border: 2px solid var(--wood2); }
-  #patrimonioTxt.neg { color: #fff; background: var(--debt); text-shadow: 1px 1px 0 rgba(0,0,0,.4); border: 2px solid var(--wood2); }
-  .avance { background: var(--track); border: 2px solid var(--wood2); height: 10px; border-radius: 4px; }
-  .avance i { background: linear-gradient(180deg, #ffd46a, #ff9e2d); border-right: 2px solid var(--wood2); }
-  .avance b { background: rgba(255,106,26,.5); }
-  .leyenda button { background: var(--card); border: 2px solid var(--wood2); border-radius: 8px; box-shadow: 0 2px 0 var(--wood2); }
-  .leyenda button:hover, .leyenda button:focus-visible, .leyenda button.on { border-color: var(--heart); background: #fff9df; }
-  .leyenda button.fuga { border-color: var(--debt); background: #ffe2e4; }
-  .leyenda .n { font-family: var(--fontArcade); font-size: 10px; background: var(--heart); color: #fff; border: 2px solid var(--wood2); border-radius: 50%; width: 26px; height: 26px; text-shadow: 1px 1px 0 rgba(0,0,0,.4); }
-  .leyenda .nom { font-weight: 800; color: var(--ink); font-size: 14px; }
-  .leyenda .val { color: var(--ink2); font-weight: 700; }
-  .stat, .ind { background: var(--card); border: 2px solid var(--wood2); border-radius: 8px; box-shadow: 0 2px 0 var(--wood2); }
-  .stat small, .ind small { font-family: var(--fontArcade); font-size: 9px; color: var(--wood2); letter-spacing: .05em; }
-  .stat strong, .ind strong { font-family: var(--fontArcade); font-size: 14px; color: var(--ink); }
+  /* ---------- Bulldozer Master tycoon ---------- */
+  html, body { font-family: var(--fontBody), sans-serif; }
+  header { padding-top: 20px; }
+  header h1 { font-family: var(--fontTitle); font-weight: 800; font-size: 28px; letter-spacing: -.01em; color: #fff; line-height: 1.05; text-shadow: var(--outline), 4px 4px 0 var(--earth2); }
+  header p { color: var(--earth2); font-weight: 600; font-size: 14px; text-shadow: 0 1px 0 rgba(255,255,255,.6); }
+  .card { background: var(--card); border: 3px solid var(--earth); border-radius: 18px;
+    box-shadow: 0 6px 0 var(--earth), 0 10px 0 rgba(0,0,0,.14); padding: 12px; }
+  h2.t { font-family: var(--fontTitle); font-weight: 800; color: var(--earth2); font-size: 14px; letter-spacing: .05em; }
+  .reloj .fecha { font-family: var(--fontTitle); font-weight: 800; font-size: 24px; color: #fff; text-shadow: var(--outline); line-height: 1.15; }
+  .chip { background: var(--panel2); color: var(--earth2); border: 2px solid var(--earth); border-radius: 999px; font-weight: 700; padding: 2px 10px; }
+  .chip.vac { background: var(--vac); color: #0a2a44; border-color: #2970a8; }
+  .chip.agro { background: var(--agro); color: #2d4a12; border-color: #558b2f; }
+  .btn { font-family: var(--fontTitle); font-weight: 800; font-size: 14px; letter-spacing: .01em; color: #fff;
+    background: linear-gradient(180deg, #ff6a3d, #d94518); border: 3px solid var(--earth2); border-radius: 14px;
+    padding: 11px 16px; box-shadow: 0 5px 0 var(--earth2), inset 0 2px 0 rgba(255,255,255,.35); text-shadow: 1px 1px 0 rgba(0,0,0,.35);
+    transform: translateY(0); transition: transform .12s cubic-bezier(.17,.88,.32,1.28), box-shadow .12s ease, filter .12s ease; }
+  .btn:hover:not(:disabled) { transform: translateY(-1px); filter: brightness(1.05); }
+  .btn:active:not(:disabled) { transform: translateY(3px) scale(.96); box-shadow: 0 2px 0 var(--earth2), inset 0 2px 0 rgba(255,255,255,.3); }
+  .btn.sec { background: linear-gradient(180deg, #ffd96e, var(--dozer2)); color: var(--earth2); text-shadow: 0 1px 0 rgba(255,255,255,.5); }
+  .btn.play { background: linear-gradient(180deg, #7bd96d, #3ea53a); }
+  .seg button { font-family: var(--fontTitle); font-weight: 700; font-size: 12px; color: var(--earth2);
+    background: linear-gradient(180deg, #fff, #ffe8b0); border: 2px solid var(--earth); border-radius: 10px; box-shadow: 0 3px 0 var(--earth); transition: transform .12s cubic-bezier(.17,.88,.32,1.28), box-shadow .12s ease; }
+  .seg button[aria-pressed=true] { background: linear-gradient(180deg, #ffe066, var(--dozer2)); color: var(--earth2); border-color: var(--earth2); }
+  .seg button:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 var(--earth); }
+  #patrimonioTxt { font-family: var(--fontTitle); font-weight: 800; font-size: 14px; padding: 3px 10px; border-radius: 999px; transition: transform .25s cubic-bezier(.17,.88,.32,1.28); }
+  #patrimonioTxt.pos { color: #fff; background: linear-gradient(180deg, #4caf50, #2e7d32); text-shadow: 1px 1px 0 rgba(0,0,0,.4); border: 2px solid var(--earth2); }
+  #patrimonioTxt.neg { color: #fff; background: linear-gradient(180deg, #ef5350, #c62828); text-shadow: 1px 1px 0 rgba(0,0,0,.4); border: 2px solid var(--earth2); }
+  #patrimonioTxt.bump { transform: scale(1.18); }
+  .avance { background: var(--track); border: 2px solid var(--earth); height: 12px; border-radius: 999px; overflow: hidden; }
+  .avance i { background: linear-gradient(180deg, #ffd46a, var(--dozer2)); border-right: 2px solid var(--earth2); }
+  .avance b { background: rgba(255,166,26,.5); }
+  .leyenda button { background: linear-gradient(180deg, #fff, var(--panel)); border: 2px solid var(--earth); border-radius: 14px; box-shadow: 0 3px 0 var(--earth); transition: transform .12s ease, box-shadow .12s ease; }
+  .leyenda button:hover, .leyenda button:focus-visible, .leyenda button.on { border-color: var(--dozer2); background: #fff8df; }
+  .leyenda button:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--earth); }
+  .leyenda button.fuga { border-color: var(--debt); background: #ffe2e2; }
+  .leyenda .n { font-family: var(--fontTitle); font-weight: 800; font-size: 13px; background: linear-gradient(180deg, #ffd46a, var(--dozer2)); color: var(--earth2); border: 2px solid var(--earth2); border-radius: 50%; width: 28px; height: 28px; }
+  .leyenda .nom { font-weight: 700; color: var(--ink); font-size: 14px; }
+  .leyenda .val { color: var(--ink2); font-weight: 600; }
+  .stat, .ind { background: linear-gradient(180deg, #fff, var(--panel)); border: 2px solid var(--earth); border-radius: 14px; box-shadow: 0 3px 0 var(--earth); }
+  .stat small, .ind small { font-family: var(--fontTitle); font-weight: 700; font-size: 11px; color: var(--earth2); letter-spacing: .03em; }
+  .stat strong, .ind strong { font-family: var(--fontTitle); font-weight: 800; font-size: 18px; color: var(--ink); }
   .stat.good strong { color: var(--ok); } .stat.bad strong { color: var(--debt); }
-  .proy .pos { color: var(--ok); } .proy .neg { color: var(--debt); }
-  input[type=range] { accent-color: var(--heart); }
-  input[type=text], input[type=number] { background: #fff9df; border: 2px solid var(--wood2); border-radius: 6px; color: var(--ink); }
-  .evento { border: 3px solid var(--heart); background: #fff8df; }
-  .evento h3 { font-family: var(--fontArcade); font-size: 13px; color: var(--debt); }
-  .evento .op { background: #fff; border: 2px solid var(--wood2); border-radius: 6px; box-shadow: 0 2px 0 var(--wood2); font-weight: 700; }
-  .evento .op:hover, .evento .op:focus-visible { border-color: var(--heart); background: #fff4d6; }
-  .seg button:focus-visible, .btn:focus-visible, input:focus-visible, .mesT:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+  .proy .pos { color: var(--ok); font-weight: 800; } .proy .neg { color: var(--debt); font-weight: 800; }
+  input[type=range] { accent-color: var(--dozer2); }
+  input[type=text], input[type=number] { font-family: var(--fontBody); background: #fff8df; border: 2px solid var(--earth); border-radius: 10px; color: var(--ink); font-weight: 600; }
+  .evento { border: 3px solid var(--dozer2); background: #fff8df; box-shadow: 0 6px 0 var(--earth), 0 0 0 4px rgba(255,199,44,.25); animation: pulso 1.8s ease-in-out infinite; }
+  @keyframes pulso { 0%, 100% { box-shadow: 0 6px 0 var(--earth), 0 0 0 4px rgba(255,199,44,.25); } 50% { box-shadow: 0 6px 0 var(--earth), 0 0 0 10px rgba(255,199,44,.1); } }
+  .evento h3 { font-family: var(--fontTitle); font-weight: 800; font-size: 17px; color: var(--copper); }
+  .evento .op { background: #fff; border: 2px solid var(--earth); border-radius: 12px; box-shadow: 0 3px 0 var(--earth); font-weight: 700; transition: transform .12s cubic-bezier(.17,.88,.32,1.28); }
+  .evento .op:hover, .evento .op:focus-visible { border-color: var(--dozer2); background: #fff4d6; }
+  .evento .op:active { transform: translateY(2px) scale(.98); box-shadow: 0 1px 0 var(--earth); }
+  .seg button:focus-visible, .btn:focus-visible, input:focus-visible, .mesT:focus-visible { outline: 3px solid var(--dozer2); outline-offset: 2px; }
   .mesT:hover, .mesT:focus-visible, .mesT.sel { background: #fff4d6; }
-  .toast { font-family: var(--fontArcade); font-size: 11px; background: var(--heart); color: #fff; border: 3px solid var(--wood2); box-shadow: 0 4px 0 var(--wood2); text-shadow: 1px 1px 0 rgba(0,0,0,.4); }
-  dialog { background: var(--card); border: 4px solid var(--wood2); box-shadow: 0 8px 0 var(--wood2), 0 30px 80px -10px rgba(0,0,0,.4); border-radius: 10px; color: var(--ink); }
-  dialog::backdrop { background: rgba(14,46,11,.55); }
-  dialog h2 { font-family: var(--fontArcade); font-size: 18px; color: var(--debt); text-shadow: var(--outline); line-height: 1.2; }
-  .modos button { background: var(--card); border: 2px solid var(--wood2); color: var(--ink); box-shadow: 0 2px 0 var(--wood2); }
-  .modos button b { font-family: var(--fontArcade); font-size: 11px; color: var(--wood2); letter-spacing: .04em; }
-  .modos button[aria-checked=true] { background: #ffe37a; border-color: var(--heart); }
-  .comp th { font-family: var(--fontArcade); font-size: 10px; color: var(--wood2); letter-spacing: .04em; }
-  .comp th, .comp td { border-bottom: 1px solid var(--wood); }
-  .barra { background: var(--card); border-top: 3px solid var(--wood2); }
-  .barra b { font-family: var(--fontArcade); font-size: 15px; }
-  .ecoFuentes summary { font-weight: 800; color: var(--wood2); }
-  .src.real { background: var(--realbg); color: var(--realfg); font-weight: 800; border: 1px solid var(--realfg); }
-  .src.proy { background: var(--proybg); color: var(--proyfg); font-weight: 800; border: 1px solid var(--proyfg); }
-  /* fondo del lienzo: pradera soleada con horizonte */
-  .lienzo { position: relative; border: 3px solid var(--wood2); border-radius: 10px; overflow: hidden;
+  .toast { font-family: var(--fontTitle); font-weight: 800; font-size: 14px; background: linear-gradient(180deg, var(--dozer), var(--dozer2)); color: var(--earth2); border: 3px solid var(--earth2); box-shadow: 0 6px 0 var(--earth2); text-shadow: 0 1px 0 rgba(255,255,255,.4); padding: 12px 20px; border-radius: 14px; }
+  dialog { background: var(--card); border: 4px solid var(--earth); box-shadow: 0 8px 0 var(--earth), 0 30px 80px -10px rgba(0,0,0,.4); border-radius: 20px; color: var(--ink); }
+  dialog::backdrop { background: rgba(90,58,26,.55); }
+  dialog h2 { font-family: var(--fontTitle); font-weight: 800; font-size: 26px; color: var(--copper); line-height: 1.2; }
+  .modos button { background: linear-gradient(180deg, #fff, var(--panel)); border: 2px solid var(--earth); color: var(--ink); box-shadow: 0 3px 0 var(--earth); border-radius: 14px; transition: transform .12s ease; }
+  .modos button:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--earth); }
+  .modos button b { font-family: var(--fontTitle); font-weight: 800; font-size: 15px; color: var(--earth2); }
+  .modos button[aria-checked=true] { background: #ffe8b0; border-color: var(--dozer2); }
+  .comp th { font-family: var(--fontTitle); font-weight: 700; font-size: 11px; color: var(--earth2); letter-spacing: .03em; }
+  .comp th, .comp td { border-bottom: 1px solid var(--sand); }
+  .barra { background: linear-gradient(180deg, var(--card), var(--panel)); border-top: 3px solid var(--earth); }
+  .barra b { font-family: var(--fontTitle); font-weight: 800; font-size: 17px; }
+  .ecoFuentes summary { font-weight: 700; color: var(--earth2); }
+  .src.real { background: var(--realbg); color: var(--realfg); font-weight: 700; border: 1px solid var(--realfg); border-radius: 999px; }
+  .src.proy { background: var(--proybg); color: var(--proyfg); font-weight: 700; border: 1px solid var(--proyfg); border-radius: 999px; }
+  /* lienzo: sitio minero bajo el sol */
+  .lienzo { position: relative; border: 3px solid var(--earth); border-radius: 14px; overflow: hidden;
     background:
-      radial-gradient(100px 50px at 14% 22%, rgba(255,255,255,.9), rgba(255,255,255,0) 70%),
-      radial-gradient(140px 60px at 68% 16%, rgba(255,255,255,.75), rgba(255,255,255,0) 70%),
-      linear-gradient(180deg, #6ec8ff 0%, #a8e0ff 46%, #ffd79a 62%, #ffb04d 70%, #4faf3a 76%, #2f8a2a 100%);
-    box-shadow: inset 0 -8px 0 rgba(0,0,0,.08); }
-  /* nivel de vidas (deuda) estilo arcade */
+      radial-gradient(90px 44px at 18% 20%, rgba(255,255,255,.9), rgba(255,255,255,0) 70%),
+      radial-gradient(120px 50px at 74% 16%, rgba(255,255,255,.75), rgba(255,255,255,0) 70%),
+      linear-gradient(180deg, #7ec8ef 0%, #bfe5f8 46%, #ffe0a8 62%, #e8b96f 70%, #c48e3f 76%, #8b5a2b 100%);
+    box-shadow: inset 0 -8px 0 rgba(0,0,0,.1); }
+  /* el operario que camina por el sitio */
+  .operario { position: absolute; left: 0; bottom: 6%; width: 56px; height: 72px; z-index: 3; pointer-events: none;
+    animation: patrullar 22s linear infinite; transform-origin: center bottom; will-change: transform; }
+  .operario .cuerpo { animation: bob 0.6s ease-in-out infinite; transform-origin: center bottom; }
+  .operario .brazoI { animation: braI 0.6s ease-in-out infinite; transform-origin: 28px 32px; }
+  .operario .brazoD { animation: braD 0.6s ease-in-out infinite; transform-origin: 28px 32px; }
+  .operario .piernaI { animation: piI 0.6s ease-in-out infinite; transform-origin: 28px 56px; }
+  .operario .piernaD { animation: piD 0.6s ease-in-out infinite; transform-origin: 28px 56px; }
+  @keyframes patrullar {
+    0% { transform: translateX(10px) scaleX(1); }
+    45% { transform: translateX(calc(100% + 10px)) scaleX(1); }
+    50% { transform: translateX(calc(100% + 10px)) scaleX(-1); }
+    95% { transform: translateX(10px) scaleX(-1); }
+    100% { transform: translateX(10px) scaleX(1); }
+  }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+  @keyframes braI { 0%, 100% { transform: rotate(-30deg); } 50% { transform: rotate(30deg); } }
+  @keyframes braD { 0%, 100% { transform: rotate(30deg); } 50% { transform: rotate(-30deg); } }
+  @keyframes piI { 0%, 100% { transform: rotate(25deg); } 50% { transform: rotate(-25deg); } }
+  @keyframes piD { 0%, 100% { transform: rotate(-25deg); } 50% { transform: rotate(25deg); } }
+  /* vidas en forma de corazones estilo tycoon */
   .wanted { display: inline-flex; align-items: center; gap: 2px; vertical-align: middle; }
-  .wanted .lbl { font-family: var(--fontArcade); font-size: 9px; color: var(--wood2); letter-spacing: .06em; margin-right: 4px; }
-  .wanted .st { font-size: 16px; line-height: 1; filter: grayscale(100%) brightness(1.3) contrast(.5); opacity: .55; }
-  .wanted .st.on { filter: none; opacity: 1; text-shadow: 0 0 6px rgba(239,59,77,.5); }
+  .wanted .lbl { font-family: var(--fontTitle); font-weight: 700; font-size: 11px; color: var(--earth2); letter-spacing: .04em; margin-right: 4px; }
+  .wanted .st { font-size: 16px; line-height: 1; filter: grayscale(100%) opacity(.35); }
+  .wanted .st.on { filter: none; text-shadow: 0 0 6px rgba(239,59,77,.5); }
+  /* lluvia de monedas / nube de polvo */
+  .celebracion { position: fixed; inset: 0; pointer-events: none; z-index: 30; overflow: hidden; }
+  .celebracion .coin { position: absolute; top: -40px; font-size: 24px; animation: caerMoneda 2.2s cubic-bezier(.33,.0,.66,1.0) forwards; }
+  @keyframes caerMoneda {
+    0% { transform: translate(0,0) rotate(0deg); opacity: 1; }
+    100% { transform: translate(var(--dx,0), 110vh) rotate(var(--rot,720deg)); opacity: 0.6; }
+  }
+  .celebracion .dust { position: absolute; bottom: 20%; font-size: 36px; animation: expPolvo 1.8s ease-out forwards; }
+  @keyframes expPolvo {
+    0% { transform: translate(0,0) scale(.5); opacity: .9; }
+    100% { transform: translate(var(--dx,0), -80px) scale(1.8); opacity: 0; }
+  }
+  /* toast grande flotante al cerrar mes */
+  .floatMsg { position: fixed; left: 50%; top: 30%; z-index: 31; transform: translate(-50%, 0); font-family: var(--fontTitle); font-weight: 800; font-size: 44px; text-shadow: var(--outline), 0 6px 0 var(--earth2); animation: flotarMsg 1.8s ease-out forwards; pointer-events: none; }
+  .floatMsg.pos { color: var(--dozer); }
+  .floatMsg.neg { color: #ef5350; }
+  @keyframes flotarMsg {
+    0% { opacity: 0; transform: translate(-50%, 20px) scale(.6); }
+    15% { opacity: 1; transform: translate(-50%, 0) scale(1.1); }
+    30% { transform: translate(-50%, -10px) scale(1); }
+    100% { opacity: 0; transform: translate(-50%, -140px) scale(1); }
+  }
+  /* avisos sobre los sliders al cambiar */
+  .ctrl label output { color: var(--copper); font-weight: 800; transition: transform .25s cubic-bezier(.17,.88,.32,1.28); }
+  .ctrl label output.bump { transform: scale(1.3); }
+  /* ocultar animaciones si el usuario lo pide */
+  @media (prefers-reduced-motion: reduce) {
+    .operario, .evento, .operario * { animation: none !important; }
+    .floatMsg, .celebracion .coin, .celebracion .dust { animation-duration: .4s !important; }
+  }
   .reloj .sub { font-weight: 700; gap: 10px; }
   #diaN { font-family: var(--fontArcade); font-size: 10px; color: var(--wood2); background: var(--panel2); border: 2px solid var(--wood2); border-radius: 6px; padding: 2px 6px; }
   #modoChip { font-family: var(--fontArcade); font-size: 9px; }
@@ -357,6 +413,34 @@
         </defs>
         <g id="escena"></g>
       </svg>
+      <div class="operario" aria-hidden="true" title="El dueño del taller revisando la obra">
+        <svg viewBox="0 0 56 72" width="56" height="72">
+          <!-- sombra -->
+          <ellipse cx="28" cy="70" rx="14" ry="2.5" fill="rgba(0,0,0,.25)"/>
+          <g class="cuerpo">
+            <!-- pierna izq -->
+            <g class="piernaI"><rect x="22" y="54" width="6" height="14" rx="1.5" fill="#2e3f5a"/><rect x="22" y="66" width="7" height="3" rx="1" fill="#1a1a1a"/></g>
+            <!-- pierna der -->
+            <g class="piernaD"><rect x="28" y="54" width="6" height="14" rx="1.5" fill="#2e3f5a"/><rect x="28" y="66" width="7" height="3" rx="1" fill="#1a1a1a"/></g>
+            <!-- torso overol -->
+            <rect x="19" y="32" width="18" height="24" rx="4" fill="#ff8f2b" stroke="#6b3a10" stroke-width="1.2"/>
+            <rect x="26" y="35" width="4" height="12" fill="#6b3a10"/>
+            <circle cx="22" cy="38" r="1.3" fill="#ffd96e"/>
+            <circle cx="34" cy="38" r="1.3" fill="#ffd96e"/>
+            <!-- brazos -->
+            <g class="brazoI"><rect x="15" y="34" width="6" height="16" rx="2.5" fill="#ff8f2b" stroke="#6b3a10" stroke-width="1"/><circle cx="18" cy="51" r="3" fill="#f2c391"/></g>
+            <g class="brazoD"><rect x="35" y="34" width="6" height="16" rx="2.5" fill="#ff8f2b" stroke="#6b3a10" stroke-width="1"/><circle cx="38" cy="51" r="3" fill="#f2c391"/></g>
+            <!-- cabeza y casco -->
+            <circle cx="28" cy="22" r="8" fill="#f2c391" stroke="#6b3a10" stroke-width="1"/>
+            <rect x="24" y="23" width="2" height="1.5" fill="#1a1a1a"/>
+            <rect x="30" y="23" width="2" height="1.5" fill="#1a1a1a"/>
+            <path d="M25 27 Q28 29 31 27" stroke="#6b3a10" stroke-width="1" fill="none" stroke-linecap="round"/>
+            <!-- casco amarillo -->
+            <path d="M18 18 Q28 6 38 18 L38 20 L18 20 Z" fill="#ffc72c" stroke="#6b3a10" stroke-width="1.2"/>
+            <rect x="17" y="19" width="22" height="2.5" rx="1" fill="#e09a0b" stroke="#6b3a10" stroke-width="1"/>
+          </g>
+        </svg>
+      </div>
       </div>
       <div class="hint" id="hint" aria-live="polite"><b>Cómo se lee</b>La plata entra por la izquierda (pedidos → torno → cinta de cobro), cae en el tanque de caja y sale por la derecha (acero, sueldos, ARCA, luz y gas). Con el tiempo corriendo vas a ver las monedas viajar.</div>
       <div class="leyenda" id="leyenda" aria-label="Piezas de la máquina"></div>
@@ -469,6 +553,7 @@ function avanzar(n, silencioso = false) {
   if (r.cierres.length) {
     ultimoInforme = r.cierres[r.cierres.length - 1];
     aviso(`Cierre de ${ultimoInforme.mesNombre}: resultado de caja ${millones(ultimoInforme.resultadoCaja)}.`);
+    celebrar(ultimoInforme.resultadoCaja);
     if (pararCierre.checked && !estado.terminada && velocidad !== "real") pausar();
   }
   if (r.pausa) { pausar(false); aviso(`${r.pausa.icono} Novedad: ${r.pausa.titulo}. Elegí qué hacer.`); setTimeout(() => document.getElementById("eventoBox").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }), 60); }
@@ -942,7 +1027,7 @@ function cambiarPalanca(k, v) {
   const antes = estado.palancas[k];
   estado.palancas = { ...estado.palancas, ...validarPalancas({ [k]: v }) };
   const c = CTRL.find((x) => x.k === k);
-  document.getElementById("o_" + k).textContent = c.fmt(estado.palancas[k]);
+  const out = document.getElementById("o_" + k); out.textContent = c.fmt(estado.palancas[k]); if (!reduce) { out.classList.add("bump"); setTimeout(() => out.classList.remove("bump"), 260); }
   document.querySelectorAll(`.seg button[data-k="${k}"]`).forEach((b) => b.setAttribute("aria-pressed", +b.dataset.v === estado.palancas[k]));
   if (k === "plazoCobro" && estado.palancas[k] > antes) aviso(`Alargar el plazo deja un hueco: lo que vendas desde mañana recién se cobra en ${estado.palancas[k]} días.`);
   refrescar(); guardar();
@@ -951,6 +1036,44 @@ function cambiarPalanca(k, v) {
 // =================== paneles ===================
 let toastT;
 function aviso(txt) { const el = document.getElementById("toast"); el.textContent = txt; el.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove("on"), 3200); }
+
+// Efectos satisfactorios tipo tycoon: monedas doradas o nube de polvo + toast grande al cerrar el mes
+function celebrar(resultadoCaja) {
+  if (reduce) return;
+  const positivo = resultadoCaja >= 0;
+  const cap = document.createElement("div"); cap.className = "celebracion";
+  const vw = window.innerWidth;
+  if (positivo) {
+    const cant = Math.min(28, 8 + Math.round(Math.abs(resultadoCaja) / 1e6));
+    const emojis = ["🪙", "💰", "💲"];
+    for (let i = 0; i < cant; i++) {
+      const c = document.createElement("span"); c.className = "coin";
+      c.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      c.style.left = (10 + Math.random() * (vw - 40)) + "px";
+      c.style.setProperty("--dx", (Math.random() * 100 - 50) + "px");
+      c.style.setProperty("--rot", (360 + Math.random() * 720) + "deg");
+      c.style.animationDelay = (Math.random() * 0.4) + "s";
+      c.style.fontSize = (22 + Math.random() * 14) + "px";
+      cap.appendChild(c);
+    }
+  } else {
+    for (let i = 0; i < 10; i++) {
+      const d = document.createElement("span"); d.className = "dust";
+      d.textContent = "💨";
+      d.style.left = (20 + Math.random() * (vw - 60)) + "px";
+      d.style.setProperty("--dx", (Math.random() * 120 - 60) + "px");
+      d.style.animationDelay = (Math.random() * 0.3) + "s";
+      cap.appendChild(d);
+    }
+  }
+  document.body.appendChild(cap);
+  // Toast grande flotando con el monto
+  const msg = document.createElement("div"); msg.className = "floatMsg " + (positivo ? "pos" : "neg");
+  msg.textContent = (positivo ? "+" : "") + millones(resultadoCaja);
+  document.body.appendChild(msg);
+  const bump = document.getElementById("patrimonioTxt"); if (bump) { bump.classList.add("bump"); setTimeout(() => bump.classList.remove("bump"), 300); }
+  setTimeout(() => { cap.remove(); msg.remove(); }, 2400);
+}
 function cambioReal() { const L = lectura(estado); return L.patrimonioReal / L.patrimonioInicialReal - 1; }
 const fmtPct = (c) => (c >= 0 ? "+" : "") + (c * 100).toFixed(1).replace(".", ",") + "%";
 
