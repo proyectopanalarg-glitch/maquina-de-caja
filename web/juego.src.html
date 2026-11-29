@@ -284,13 +284,14 @@
       linear-gradient(180deg, #7ec8ef 0%, #bfe5f8 46%, #ffe0a8 62%, #e8b96f 70%, #c48e3f 76%, #8b5a2b 100%);
     box-shadow: inset 0 -8px 0 rgba(0,0,0,.1); }
   /* el operario que camina por el sitio */
-  .operario { position: absolute; left: 0; bottom: 6%; width: 56px; height: 72px; z-index: 3; pointer-events: none;
-    animation: patrullar 22s linear infinite; transform-origin: center bottom; will-change: transform; }
+  .operario { position: absolute; left: 0; bottom: 4%; width: 64px; height: 88px; z-index: 3; pointer-events: none;
+    animation: patrullar 22s linear infinite; transform-origin: center bottom; will-change: transform;
+    filter: drop-shadow(0 2px 2px rgba(0,0,0,.25)); }
   .operario .cuerpo { animation: bob 0.6s ease-in-out infinite; transform-origin: center bottom; }
-  .operario .brazoI { animation: braI 0.6s ease-in-out infinite; transform-origin: 28px 32px; }
-  .operario .brazoD { animation: braD 0.6s ease-in-out infinite; transform-origin: 28px 32px; }
-  .operario .piernaI { animation: piI 0.6s ease-in-out infinite; transform-origin: 28px 56px; }
-  .operario .piernaD { animation: piD 0.6s ease-in-out infinite; transform-origin: 28px 56px; }
+  .operario .brazoI { animation: braI 0.6s ease-in-out infinite; transform-origin: 17px 42px; }
+  .operario .brazoD { animation: braD 0.6s ease-in-out infinite; transform-origin: 47px 42px; }
+  .operario .piernaI { animation: piI 0.6s ease-in-out infinite; transform-origin: 28px 64px; }
+  .operario .piernaD { animation: piD 0.6s ease-in-out infinite; transform-origin: 35px 64px; }
   @keyframes patrullar {
     0% { transform: translateX(10px) scaleX(1); }
     45% { transform: translateX(calc(100% + 10px)) scaleX(1); }
@@ -299,10 +300,10 @@
     100% { transform: translateX(10px) scaleX(1); }
   }
   @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
-  @keyframes braI { 0%, 100% { transform: rotate(-30deg); } 50% { transform: rotate(30deg); } }
-  @keyframes braD { 0%, 100% { transform: rotate(30deg); } 50% { transform: rotate(-30deg); } }
-  @keyframes piI { 0%, 100% { transform: rotate(25deg); } 50% { transform: rotate(-25deg); } }
-  @keyframes piD { 0%, 100% { transform: rotate(-25deg); } 50% { transform: rotate(25deg); } }
+  @keyframes braI { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(14deg); } }
+  @keyframes braD { 0%, 100% { transform: rotate(18deg); } 50% { transform: rotate(-14deg); } }
+  @keyframes piI { 0%, 100% { transform: rotate(18deg); } 50% { transform: rotate(-18deg); } }
+  @keyframes piD { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(18deg); } }
   /* vidas en forma de corazones estilo tycoon */
   .wanted { display: inline-flex; align-items: center; gap: 2px; vertical-align: middle; }
   .wanted .lbl { font-family: var(--fontTitle); font-weight: 700; font-size: 11px; color: var(--earth2); letter-spacing: .04em; margin-right: 4px; }
@@ -443,30 +444,88 @@
         <g id="escena"></g>
       </svg>
       <div class="operario" aria-hidden="true" title="El dueño del taller revisando la obra">
-        <svg viewBox="0 0 56 72" width="56" height="72">
+        <svg viewBox="0 0 64 88" width="64" height="88">
+          <defs>
+            <linearGradient id="opCasco" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffe15c"/><stop offset=".55" stop-color="#ffc72c"/><stop offset="1" stop-color="#d98b06"/></linearGradient>
+            <linearGradient id="opOverol" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3d5a8a"/><stop offset=".55" stop-color="#2e4472"/><stop offset="1" stop-color="#1e2d4c"/></linearGradient>
+            <linearGradient id="opCamisa" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff4a4a"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+            <linearGradient id="opPiel" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffd8a8"/><stop offset="1" stop-color="#e8b58a"/></linearGradient>
+            <linearGradient id="opBota" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6b3a10"/><stop offset="1" stop-color="#3e1f06"/></linearGradient>
+          </defs>
           <!-- sombra -->
-          <ellipse cx="28" cy="70" rx="14" ry="2.5" fill="rgba(0,0,0,.25)"/>
+          <ellipse cx="32" cy="85" rx="16" ry="3" fill="rgba(0,0,0,.28)"/>
           <g class="cuerpo">
-            <!-- pierna izq -->
-            <g class="piernaI"><rect x="22" y="54" width="6" height="14" rx="1.5" fill="#2e3f5a"/><rect x="22" y="66" width="7" height="3" rx="1" fill="#1a1a1a"/></g>
-            <!-- pierna der -->
-            <g class="piernaD"><rect x="28" y="54" width="6" height="14" rx="1.5" fill="#2e3f5a"/><rect x="28" y="66" width="7" height="3" rx="1" fill="#1a1a1a"/></g>
-            <!-- torso overol -->
-            <rect x="19" y="32" width="18" height="24" rx="4" fill="#ff8f2b" stroke="#6b3a10" stroke-width="1.2"/>
-            <rect x="26" y="35" width="4" height="12" fill="#6b3a10"/>
-            <circle cx="22" cy="38" r="1.3" fill="#ffd96e"/>
-            <circle cx="34" cy="38" r="1.3" fill="#ffd96e"/>
-            <!-- brazos -->
-            <g class="brazoI"><rect x="15" y="34" width="6" height="16" rx="2.5" fill="#ff8f2b" stroke="#6b3a10" stroke-width="1"/><circle cx="18" cy="51" r="3" fill="#f2c391"/></g>
-            <g class="brazoD"><rect x="35" y="34" width="6" height="16" rx="2.5" fill="#ff8f2b" stroke="#6b3a10" stroke-width="1"/><circle cx="38" cy="51" r="3" fill="#f2c391"/></g>
-            <!-- cabeza y casco -->
-            <circle cx="28" cy="22" r="8" fill="#f2c391" stroke="#6b3a10" stroke-width="1"/>
-            <rect x="24" y="23" width="2" height="1.5" fill="#1a1a1a"/>
-            <rect x="30" y="23" width="2" height="1.5" fill="#1a1a1a"/>
-            <path d="M25 27 Q28 29 31 27" stroke="#6b3a10" stroke-width="1" fill="none" stroke-linecap="round"/>
-            <!-- casco amarillo -->
-            <path d="M18 18 Q28 6 38 18 L38 20 L18 20 Z" fill="#ffc72c" stroke="#6b3a10" stroke-width="1.2"/>
-            <rect x="17" y="19" width="22" height="2.5" rx="1" fill="#e09a0b" stroke="#6b3a10" stroke-width="1"/>
+            <!-- piernas -->
+            <g class="piernaI">
+              <rect x="25" y="62" width="7" height="16" rx="2" fill="url(#opOverol)" stroke="#121a2e" stroke-width="1"/>
+              <rect x="24" y="76" width="9" height="5" rx="2" fill="url(#opBota)" stroke="#121a2e" stroke-width="1"/>
+              <rect x="24" y="80" width="9" height="2" rx="1" fill="#0a0a0a"/>
+            </g>
+            <g class="piernaD">
+              <rect x="32" y="62" width="7" height="16" rx="2" fill="url(#opOverol)" stroke="#121a2e" stroke-width="1"/>
+              <rect x="31" y="76" width="9" height="5" rx="2" fill="url(#opBota)" stroke="#121a2e" stroke-width="1"/>
+              <rect x="31" y="80" width="9" height="2" rx="1" fill="#0a0a0a"/>
+            </g>
+            <!-- torso: overol azul sobre camisa roja -->
+            <!-- camisa roja asoma por el cuello y los brazos -->
+            <path d="M18 36 Q22 32 32 32 Q42 32 46 36 L46 42 L18 42 Z" fill="url(#opCamisa)" stroke="#7a1414" stroke-width="1"/>
+            <!-- overol -->
+            <path d="M19 40 Q20 38 25 38 L25 44 L29 44 L29 38 L35 38 L35 44 L39 44 L39 38 Q44 38 45 40 L45 64 Q45 66 43 66 L21 66 Q19 66 19 64 Z" fill="url(#opOverol)" stroke="#121a2e" stroke-width="1.2"/>
+            <!-- bolsillo centro -->
+            <rect x="27" y="48" width="10" height="10" rx="1.2" fill="none" stroke="#121a2e" stroke-width=".8" opacity=".7"/>
+            <rect x="29" y="50" width="6" height="1.5" fill="#121a2e" opacity=".5"/>
+            <!-- botones del overol -->
+            <circle cx="27" cy="43" r="1.4" fill="#ffd96e" stroke="#7a4a0a" stroke-width=".4"/>
+            <circle cx="37" cy="43" r="1.4" fill="#ffd96e" stroke="#7a4a0a" stroke-width=".4"/>
+            <!-- brazo izquierdo con portapapeles -->
+            <g class="brazoI">
+              <rect x="14" y="40" width="7" height="14" rx="3" fill="url(#opCamisa)" stroke="#7a1414" stroke-width="1"/>
+              <rect x="14" y="52" width="7" height="6" rx="2" fill="url(#opOverol)" stroke="#121a2e" stroke-width=".8"/>
+              <circle cx="17.5" cy="59" r="3" fill="url(#opPiel)" stroke="#8a5a2a" stroke-width=".8"/>
+              <!-- portapapeles en mano izq -->
+              <rect x="10" y="58" width="10" height="13" rx="1.2" fill="#f5dd8a" stroke="#6b3a10" stroke-width="1"/>
+              <rect x="12" y="57" width="6" height="2.5" rx=".6" fill="#6b3a10"/>
+              <rect x="11" y="61" width="8" height="1" fill="#6b3a10" opacity=".7"/>
+              <rect x="11" y="63.5" width="6" height="1" fill="#6b3a10" opacity=".5"/>
+              <rect x="11" y="66" width="7" height="1" fill="#6b3a10" opacity=".5"/>
+            </g>
+            <!-- brazo derecho saludando/sosteniendo -->
+            <g class="brazoD">
+              <rect x="43" y="40" width="7" height="14" rx="3" fill="url(#opCamisa)" stroke="#7a1414" stroke-width="1"/>
+              <rect x="43" y="52" width="7" height="6" rx="2" fill="url(#opOverol)" stroke="#121a2e" stroke-width=".8"/>
+              <circle cx="46.5" cy="59" r="3" fill="url(#opPiel)" stroke="#8a5a2a" stroke-width=".8"/>
+            </g>
+            <!-- cuello -->
+            <rect x="29" y="27" width="6" height="5" fill="url(#opPiel)" stroke="#8a5a2a" stroke-width=".8"/>
+            <!-- cabeza -->
+            <ellipse cx="32" cy="22" rx="10" ry="10.5" fill="url(#opPiel)" stroke="#8a5a2a" stroke-width="1"/>
+            <!-- orejas -->
+            <ellipse cx="22" cy="23" rx="2" ry="3" fill="url(#opPiel)" stroke="#8a5a2a" stroke-width=".8"/>
+            <ellipse cx="42" cy="23" rx="2" ry="3" fill="url(#opPiel)" stroke="#8a5a2a" stroke-width=".8"/>
+            <!-- ojos -->
+            <ellipse cx="28" cy="22" rx="1.8" ry="2" fill="#fff"/>
+            <ellipse cx="36" cy="22" rx="1.8" ry="2" fill="#fff"/>
+            <circle cx="28.3" cy="22.3" r="1.1" fill="#1a1a2a"/>
+            <circle cx="36.3" cy="22.3" r="1.1" fill="#1a1a2a"/>
+            <circle cx="28.7" cy="21.9" r=".4" fill="#fff"/>
+            <circle cx="36.7" cy="21.9" r=".4" fill="#fff"/>
+            <!-- cejas -->
+            <rect x="26" y="19" width="4.2" height="1.4" rx=".6" fill="#3a2410"/>
+            <rect x="33.8" y="19" width="4.2" height="1.4" rx=".6" fill="#3a2410"/>
+            <!-- bigote estilo criollo -->
+            <path d="M26 26 Q29 28 32 27 Q35 28 38 26 Q37 29 32 29 Q27 29 26 26 Z" fill="#3a2410" stroke="#1a1004" stroke-width=".4"/>
+            <!-- boca -->
+            <path d="M28.5 31 Q32 32 35.5 31" stroke="#5a3a1a" stroke-width="1" fill="none" stroke-linecap="round"/>
+            <!-- casco con visera y banda -->
+            <path d="M20 17 Q22 7 32 6 Q42 7 44 17 L44 19 L20 19 Z" fill="url(#opCasco)" stroke="#6b3a10" stroke-width="1.2"/>
+            <!-- reflejo del casco -->
+            <path d="M24 10 Q28 7 32 7" stroke="#fff6c8" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/>
+            <!-- visera -->
+            <path d="M17 18 L47 18 L47 21 Q32 24 17 21 Z" fill="#d98b06" stroke="#6b3a10" stroke-width="1"/>
+            <!-- banda del casco -->
+            <rect x="20" y="17" width="24" height="2.4" rx="1" fill="#6b3a10" opacity=".55"/>
+            <!-- iniciales DC -->
+            <text x="32" y="15" text-anchor="middle" font-family="Baloo 2, Fredoka, Trebuchet MS, sans-serif" font-weight="800" font-size="6" fill="#6b3a10">DC</text>
           </g>
         </svg>
       </div>
