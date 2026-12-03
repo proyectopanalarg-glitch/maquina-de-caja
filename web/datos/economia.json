@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-02T12:17:41.551Z",
- "fechaDatos": "2026-12-01",
+ "actualizado": "2026-12-03T12:28:01.801Z",
+ "fechaDatos": "2026-12-02",
  "fuentes": [
   {
    "id": "bcra",
@@ -15,14 +15,14 @@
    "nombre": "Dólar MEP (bolsa) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/bolsa",
    "ok": true,
-   "nota": "último 2026-12-01 = $1668.4"
+   "nota": "último 2026-12-02 = $1653.5"
   },
   {
    "id": "dolar_oficial",
    "nombre": "Dólar oficial (BNA, venta) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/oficial",
    "ok": true,
-   "nota": "último 2026-12-01 = $1630"
+   "nota": "último 2026-12-02 = $1645"
   },
   {
    "id": "feriados",
@@ -50,7 +50,7 @@
    "nombre": "Tasa de plazo fijo a 30 días (mediana de bancos, TNA) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/finanzas/tasas/plazoFijo",
    "ok": true,
-   "nota": "mediana de 34 bancos = 21.0% TNA"
+   "nota": "mediana de 33 bancos = 20.0% TNA"
   },
   {
    "id": "salarios",
@@ -61,10 +61,6 @@
   }
  ],
  "dolarOficial": [
-  [
-   "2025-10-07",
-   1455
-  ],
   [
    "2025-10-08",
    1455
@@ -1744,13 +1740,13 @@
   [
    "2026-12-01",
    1630
+  ],
+  [
+   "2026-12-02",
+   1645
   ]
  ],
  "dolarMayorista": [
-  [
-   "2025-10-07",
-   1429.75
-  ],
   [
    "2025-10-08",
    1429.75
@@ -2846,13 +2842,13 @@
   [
    "2026-12-01",
    1619.2463
+  ],
+  [
+   "2026-12-02",
+   1617.5855
   ]
  ],
  "dolarMEP": [
-  [
-   "2025-10-07",
-   1541
-  ],
   [
    "2025-10-08",
    1532.5
@@ -4532,6 +4528,10 @@
   [
    "2026-12-01",
    1668.4
+  ],
+  [
+   "2026-12-02",
+   1653.5
   ]
  ],
  "inflacion": [
@@ -4649,10 +4649,6 @@
   "valor": 21.8
  },
  "tasaPlazoFijo": [
-  [
-   "2025-10-07",
-   42.3
-  ],
   [
    "2025-10-08",
    41.85
@@ -5779,14 +5775,14 @@
   ],
   [
    "2026-12-01",
-   21
+   20.86
+  ],
+  [
+   "2026-12-02",
+   20
   ]
  ],
  "tasaAdelantos": [
-  [
-   "2025-10-07",
-   52.92
-  ],
   [
    "2025-10-08",
    66.87
@@ -6877,11 +6873,15 @@
   ],
   [
    "2026-11-27",
-   25.29
+   25.25
   ],
   [
    "2026-11-30",
    26.9
+  ],
+  [
+   "2026-12-01",
+   26.81
   ]
  ],
  "ipimMetal": [],
@@ -7261,5 +7261,5 @@
    "tipo": "inamovible"
   }
  ],
- "deslizamientoMensual": 2.71
+ "deslizamientoMensual": 3.35
 }
