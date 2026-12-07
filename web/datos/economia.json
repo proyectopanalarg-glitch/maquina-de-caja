@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-06T10:59:08.816Z",
- "fechaDatos": "2026-12-05",
+ "actualizado": "2026-12-07T11:19:03.315Z",
+ "fechaDatos": "2026-12-06",
  "fuentes": [
   {
    "id": "bcra",
@@ -15,14 +15,14 @@
    "nombre": "Dólar MEP (bolsa) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/bolsa",
    "ok": true,
-   "nota": "último 2026-12-06 = $1659.4"
+   "nota": "último 2026-12-07 = $1659.4"
   },
   {
    "id": "dolar_oficial",
    "nombre": "Dólar oficial (BNA, venta) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/oficial",
    "ok": true,
-   "nota": "último 2026-12-06 = $1645"
+   "nota": "último 2026-12-07 = $1645"
   },
   {
    "id": "feriados",
@@ -43,7 +43,7 @@
    "nombre": "Precios mayoristas de productos metálicos (INDEC) — datos.gob.ar",
    "url": "https://apis.datos.gob.ar/series/api/search/?q=precios mayoristas metalicos",
    "ok": false,
-   "nota": "No se pudo actualizar (sin series para \"precios mayoristas productos metalicos\"). Se conservan los datos anteriores."
+   "nota": "No se pudo actualizar (HTTP 521). Se conservan los datos anteriores."
   },
   {
    "id": "plazo_fijo",
@@ -56,15 +56,11 @@
    "id": "salarios",
    "nombre": "Índice de salarios, sector privado registrado (INDEC) — datos.gob.ar",
    "url": "https://apis.datos.gob.ar/series/api/search/?q=indice de salarios privado registrado",
-   "ok": true,
-   "nota": "149.1_SOR_PRIADO_OCTU_0_25: Índice de Salarios. Empleo registrado. Sector privado. indice_salarios_registrado_sector_privado Índice de salarios. Base octubre 2016 · último 2026-08"
+   "ok": false,
+   "nota": "No se pudo actualizar (HTTP 521). Se conservan los datos anteriores del 2026-12-05."
   }
  ],
  "dolarOficial": [
-  [
-   "2025-10-11",
-   1450
-  ],
   [
    "2025-10-12",
    1450
@@ -1748,6 +1744,10 @@
   [
    "2026-12-06",
    1645
+  ],
+  [
+   "2026-12-07",
+   1645
   ]
  ],
  "dolarMayorista": [
@@ -2853,10 +2853,6 @@
   ]
  ],
  "dolarMEP": [
-  [
-   "2025-10-11",
-   1458
-  ],
   [
    "2025-10-12",
    1458
@@ -4540,6 +4536,10 @@
   [
    "2026-12-06",
    1659.4
+  ],
+  [
+   "2026-12-07",
+   1659.4
   ]
  ],
  "inflacion": [
@@ -5791,6 +5791,10 @@
   ],
   [
    "2026-12-05",
+   20
+  ],
+  [
+   "2026-12-06",
    20
   ]
  ],
