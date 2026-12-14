@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-13T01:59:26.294Z",
- "fechaDatos": "2026-12-11",
+ "actualizado": "2026-12-14T01:53:32.500Z",
+ "fechaDatos": "2026-12-12",
  "fuentes": [
   {
    "id": "bcra",
@@ -15,14 +15,14 @@
    "nombre": "Dólar MEP (bolsa) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/bolsa",
    "ok": true,
-   "nota": "último 2026-12-12 = $1665.4"
+   "nota": "último 2026-12-13 = $1665.4"
   },
   {
    "id": "dolar_oficial",
    "nombre": "Dólar oficial (BNA, venta) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/oficial",
    "ok": true,
-   "nota": "último 2026-12-12 = $1655"
+   "nota": "último 2026-12-13 = $1655"
   },
   {
    "id": "feriados",
@@ -61,10 +61,6 @@
   }
  ],
  "dolarOficial": [
-  [
-   "2025-10-17",
-   1475
-  ],
   [
    "2025-10-18",
    1475
@@ -1748,13 +1744,13 @@
   [
    "2026-12-12",
    1655
+  ],
+  [
+   "2026-12-13",
+   1655
   ]
  ],
  "dolarMayorista": [
-  [
-   "2025-10-17",
-   1439.5
-  ],
   [
    "2025-10-20",
    1462.8333
@@ -2849,10 +2845,6 @@
   ]
  ],
  "dolarMEP": [
-  [
-   "2025-10-17",
-   1542.1
-  ],
   [
    "2025-10-18",
    1542.1
@@ -4536,6 +4528,10 @@
   [
    "2026-12-12",
    1665.4
+  ],
+  [
+   "2026-12-13",
+   1665.4
   ]
  ],
  "inflacion": [
@@ -4653,10 +4649,6 @@
   "valor": 21.8
  },
  "tasaPlazoFijo": [
-  [
-   "2025-10-17",
-   49.45
-  ],
   [
    "2025-10-20",
    48.28
@@ -5796,13 +5788,13 @@
   [
    "2026-12-11",
    21
+  ],
+  [
+   "2026-12-12",
+   21
   ]
  ],
  "tasaAdelantos": [
-  [
-   "2025-10-17",
-   85.02
-  ],
   [
    "2025-10-20",
    67.18
