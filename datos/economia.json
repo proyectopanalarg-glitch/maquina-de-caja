@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T16:13:36.665Z",
- "fechaDatos": "2026-12-17",
+ "actualizado": "2026-12-19T15:27:42.918Z",
+ "fechaDatos": "2026-12-18",
  "fuentes": [
   {
    "id": "bcra",
@@ -15,14 +15,14 @@
    "nombre": "Dólar MEP (bolsa) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/bolsa",
    "ok": true,
-   "nota": "último 2026-12-17 = $1678.5"
+   "nota": "último 2026-12-18 = $1661.3"
   },
   {
    "id": "dolar_oficial",
    "nombre": "Dólar oficial (BNA, venta) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/oficial",
    "ok": true,
-   "nota": "último 2026-12-17 = $1645"
+   "nota": "último 2026-12-18 = $1650"
   },
   {
    "id": "feriados",
@@ -61,10 +61,6 @@
   }
  ],
  "dolarOficial": [
-  [
-   "2025-10-23",
-   1505
-  ],
   [
    "2025-10-24",
    1515
@@ -1744,13 +1740,13 @@
   [
    "2026-12-17",
    1645
+  ],
+  [
+   "2026-12-18",
+   1650
   ]
  ],
  "dolarMayorista": [
-  [
-   "2025-10-23",
-   1484
-  ],
   [
    "2025-10-24",
    1485.9167
@@ -2842,13 +2838,13 @@
   [
    "2026-12-17",
    1617.6793
+  ],
+  [
+   "2026-12-18",
+   1622.943
   ]
  ],
  "dolarMEP": [
-  [
-   "2025-10-23",
-   1551
-  ],
   [
    "2025-10-24",
    1555.2
@@ -4528,6 +4524,10 @@
   [
    "2026-12-17",
    1678.5
+  ],
+  [
+   "2026-12-18",
+   1661.3
   ]
  ],
  "inflacion": [
@@ -4649,10 +4649,6 @@
   "valor": 21.8
  },
  "tasaPlazoFijo": [
-  [
-   "2025-10-23",
-   47.06
-  ],
   [
    "2025-10-24",
    47.12
@@ -5795,14 +5791,14 @@
   ],
   [
    "2026-12-17",
+   22.71
+  ],
+  [
+   "2026-12-18",
    21
   ]
  ],
  "tasaAdelantos": [
-  [
-   "2025-10-23",
-   61.7
-  ],
   [
    "2025-10-24",
    86.48
@@ -6869,7 +6865,7 @@
   ],
   [
    "2026-12-04",
-   28.87
+   28.89
   ],
   [
    "2026-12-09",
@@ -6894,6 +6890,10 @@
   [
    "2026-12-16",
    29.59
+  ],
+  [
+   "2026-12-17",
+   30.34
   ]
  ],
  "ipimMetal": [],
@@ -7273,5 +7273,5 @@
    "tipo": "inamovible"
   }
  ],
- "deslizamientoMensual": 3.52
+ "deslizamientoMensual": 3.51
 }
