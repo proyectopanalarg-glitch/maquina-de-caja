@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T19:48:35.487Z",
- "fechaDatos": "2026-12-20",
+ "actualizado": "2026-12-22T17:32:18.562Z",
+ "fechaDatos": "2026-12-21",
  "fuentes": [
   {
    "id": "bcra",
@@ -15,14 +15,14 @@
    "nombre": "Dólar MEP (bolsa) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/bolsa",
    "ok": true,
-   "nota": "último 2026-12-20 = $1661.3"
+   "nota": "último 2026-12-21 = $1672.6"
   },
   {
    "id": "dolar_oficial",
    "nombre": "Dólar oficial (BNA, venta) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/oficial",
    "ok": true,
-   "nota": "último 2026-12-20 = $1650"
+   "nota": "último 2026-12-21 = $1655"
   },
   {
    "id": "feriados",
@@ -50,7 +50,7 @@
    "nombre": "Tasa de plazo fijo a 30 días (mediana de bancos, TNA) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/finanzas/tasas/plazoFijo",
    "ok": true,
-   "nota": "mediana de 33 bancos = 21.0% TNA"
+   "nota": "mediana de 32 bancos = 21.0% TNA"
   },
   {
    "id": "salarios",
@@ -61,10 +61,6 @@
   }
  ],
  "dolarOficial": [
-  [
-   "2025-10-26",
-   1515
-  ],
   [
    "2025-10-27",
    1460
@@ -1744,6 +1740,10 @@
   [
    "2026-12-20",
    1650
+  ],
+  [
+   "2026-12-21",
+   1655
   ]
  ],
  "dolarMayorista": [
@@ -2838,13 +2838,13 @@
   [
    "2026-12-18",
    1622.943
+  ],
+  [
+   "2026-12-21",
+   1627.8935
   ]
  ],
  "dolarMEP": [
-  [
-   "2025-10-26",
-   1555.2
-  ],
   [
    "2025-10-27",
    1449.3
@@ -4524,6 +4524,10 @@
   [
    "2026-12-20",
    1661.3
+  ],
+  [
+   "2026-12-21",
+   1672.6
   ]
  ],
  "inflacion": [
@@ -5787,7 +5791,7 @@
   ],
   [
    "2026-12-18",
-   21
+   21.9
   ],
   [
    "2026-12-19",
@@ -5795,6 +5799,10 @@
   ],
   [
    "2026-12-20",
+   21
+  ],
+  [
+   "2026-12-21",
    21
   ]
  ],
@@ -6865,7 +6873,7 @@
   ],
   [
    "2026-12-09",
-   28.15
+   28.16
   ],
   [
    "2026-12-10",
@@ -6889,7 +6897,11 @@
   ],
   [
    "2026-12-17",
-   30.34
+   30.33
+  ],
+  [
+   "2026-12-18",
+   30.17
   ]
  ],
  "ipimMetal": [],
@@ -7269,5 +7281,5 @@
    "tipo": "inamovible"
   }
  ],
- "deslizamientoMensual": 3.34
+ "deslizamientoMensual": 3.33
 }
