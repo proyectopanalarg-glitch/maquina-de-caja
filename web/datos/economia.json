@@ -1,7 +1,7 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T20:48:36.864Z",
- "fechaDatos": "2026-12-27",
+ "actualizado": "2026-12-29T17:57:19.510Z",
+ "fechaDatos": "2026-12-28",
  "fuentes": [
   {
    "id": "bcra",
@@ -15,14 +15,14 @@
    "nombre": "Dólar MEP (bolsa) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/bolsa",
    "ok": true,
-   "nota": "último 2026-12-27 = $1664.79"
+   "nota": "último 2026-12-28 = $1652"
   },
   {
    "id": "dolar_oficial",
    "nombre": "Dólar oficial (BNA, venta) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/cotizaciones/dolares/oficial",
    "ok": true,
-   "nota": "último 2026-12-27 = $1655"
+   "nota": "último 2026-12-28 = $1655"
   },
   {
    "id": "feriados",
@@ -50,7 +50,7 @@
    "nombre": "Tasa de plazo fijo a 30 días (mediana de bancos, TNA) — ArgentinaDatos",
    "url": "https://api.argentinadatos.com/v1/finanzas/tasas/plazoFijo",
    "ok": true,
-   "nota": "mediana de 44 bancos = 21.3% TNA"
+   "nota": "mediana de 32 bancos = 21.0% TNA"
   },
   {
    "id": "salarios",
@@ -61,10 +61,6 @@
   }
  ],
  "dolarOficial": [
-  [
-   "2025-11-02",
-   1475
-  ],
   [
    "2025-11-03",
    1500
@@ -1744,6 +1740,10 @@
   [
    "2026-12-27",
    1655
+  ],
+  [
+   "2026-12-28",
+   1655
   ]
  ],
  "dolarMayorista": [
@@ -2834,13 +2834,13 @@
   [
    "2026-12-24",
    1629.9277
+  ],
+  [
+   "2026-12-28",
+   1629.996
   ]
  ],
  "dolarMEP": [
-  [
-   "2025-11-02",
-   1495.2
-  ],
   [
    "2025-11-03",
    1501.7
@@ -4520,6 +4520,10 @@
   [
    "2026-12-27",
    1664.79
+  ],
+  [
+   "2026-12-28",
+   1652
   ]
  ],
  "inflacion": [
@@ -5787,7 +5791,7 @@
   ],
   [
    "2026-12-24",
-   21
+   21.93
   ],
   [
    "2026-12-25",
@@ -5800,6 +5804,10 @@
   [
    "2026-12-27",
    21.25
+  ],
+  [
+   "2026-12-28",
+   21
   ]
  ],
  "tasaAdelantos": [
@@ -6865,7 +6873,7 @@
   ],
   [
    "2026-12-15",
-   29.45
+   29.47
   ],
   [
    "2026-12-16",
@@ -6890,6 +6898,10 @@
   [
    "2026-12-23",
    28.21
+  ],
+  [
+   "2026-12-24",
+   28.31
   ]
  ],
  "ipimMetal": [],
